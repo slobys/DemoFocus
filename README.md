@@ -7,10 +7,16 @@
 <p align="center">在 Windows 上放大屏幕细节、画箭头标重点，截图后直接提取文字。</p>
 
 <p align="center">
-  <strong><a href="https://github.com/slobys/DemoFocus-Releases/releases/latest/download/DemoFocus.exe">下载 Windows 版</a></strong>
+  <strong><a href="https://github.com/slobys/DemoFocus/releases/latest/download/DemoFocus.exe">下载 Windows 版</a></strong>
   ·
-  <a href="https://github.com/slobys/DemoFocus-Releases/releases/latest">查看最新版</a>
+  <a href="https://github.com/slobys/DemoFocus/releases/latest">查看最新版</a>
 </p>
+
+## 实际操作
+
+![DemoFocus 实录：打开放大镜、拖出箭头、框选截图并提取文字](./docs/assets/demofocus-walkthrough.gif)
+
+进入演示模式后，按 <kbd>Alt</kbd> + <kbd>M</kbd> 打开放大镜，按住 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> 拖动鼠标画箭头。按 <kbd>Ctrl</kbd> + <kbd>6</kbd> 框选截图，再点「提取文字」。
 
 ## 能做什么
 
